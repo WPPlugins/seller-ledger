@@ -1,0 +1,24 @@
+/**
+ * Seller Ledger admin styles.
+ *
+ * 1. Connection status
+ * 2. Import status
+ */
+
+/* 1. Connection status */
+.sellerledger-status-connected {
+	color: #1a7f37;
+}
+
+.sellerledger-status-error {
+	color: #d63638;
+}
+
+.sellerledger-status-warning {
+	color: #bd8600;
+}
+
+/* 2. Import status */
+.sellerledger-sync-status {
+	margin-left: 8px;
+}
